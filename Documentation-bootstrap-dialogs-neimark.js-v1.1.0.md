@@ -2,7 +2,7 @@
 A js plugin that displays dialog similar to javascript's alert, confirm, and prompt.
 Dialogs are displayed in form of modal of Bootsrap, which means this plugin is dependent to Bootsrap.
 <br /><br />
-download the latest commit of bootstrap-dialogs-neimark.js (https://github.com/neimarkbraga/bootstrap-dialogs-neimark/archive/master.zip)
+download v1.1.0 (https://github.com/neimarkbraga/bootstrap-dialogs-neimark/archive/c9fa34546bec68f6d8defa0be74716581fe3d045.zip)
 <br /><br />
 Dependencies: 
 * jquery@^3.2.1
